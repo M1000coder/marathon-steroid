@@ -1,0 +1,174 @@
+[
+  {
+    "name": "Pace per km",
+    "unit": "min/km",
+    "fields": [
+      {
+        "label": "Goal hours",
+        "default": 3.75
+      }
+    ],
+    "expr": "a*60/42.195"
+  },
+  {
+    "name": "Finish from pace",
+    "unit": "hours",
+    "fields": [
+      {
+        "label": "Pace (min/km)",
+        "default": 5.33
+      }
+    ],
+    "expr": "a*42.195/60"
+  },
+  {
+    "name": "Split 10k",
+    "unit": "minutes",
+    "fields": [
+      {
+        "label": "Pace (min/km)",
+        "default": 5.33
+      }
+    ],
+    "expr": "a*10"
+  },
+  {
+    "name": "Carb loading",
+    "unit": "g/day",
+    "fields": [
+      {
+        "label": "Weight (kg)",
+        "default": 70.0
+      },
+      {
+        "label": "g/kg",
+        "default": 9.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Gels needed",
+    "unit": "gels",
+    "fields": [
+      {
+        "label": "Race hours",
+        "default": 3.75
+      },
+      {
+        "label": "Gels/hour",
+        "default": 2.0
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Fluid needed",
+    "unit": "litres",
+    "fields": [
+      {
+        "label": "Hours",
+        "default": 3.75
+      },
+      {
+        "label": "ml/hour",
+        "default": 650.0
+      }
+    ],
+    "expr": "a*b/1000"
+  },
+  {
+    "name": "Weekly mileage build",
+    "unit": "km",
+    "fields": [
+      {
+        "label": "Now (km)",
+        "default": 42.0
+      },
+      {
+        "label": "Increase (%) ",
+        "default": 10.0
+      }
+    ],
+    "expr": "a*(1+b/100)"
+  },
+  {
+    "name": "VO2 pace guide",
+    "unit": "km/h",
+    "fields": [
+      {
+        "label": "VO2max",
+        "default": 48.0
+      },
+      {
+        "label": "Factor",
+        "default": 0.32
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Calories race",
+    "unit": "kcal",
+    "fields": [
+      {
+        "label": "Weight (kg)",
+        "default": 70.0
+      },
+      {
+        "label": "Distance (km)",
+        "default": 42.2
+      }
+    ],
+    "expr": "a*b"
+  },
+  {
+    "name": "Taper reduction",
+    "unit": "km",
+    "fields": [
+      {
+        "label": "Peak week (km)",
+        "default": 72.0
+      },
+      {
+        "label": "Taper share (%) ",
+        "default": 45.0
+      }
+    ],
+    "expr": "a*b/100"
+  },
+  {
+    "name": "Shoe life left",
+    "unit": "km",
+    "fields": [
+      {
+        "label": "Limit (km)",
+        "default": 700.0
+      },
+      {
+        "label": "Run (km)",
+        "default": 430.0
+      }
+    ],
+    "expr": "a-b"
+  },
+  {
+    "name": "Race cost total",
+    "unit": "\u20ac",
+    "fields": [
+      {
+        "label": "Entry (\u20ac)",
+        "default": 95.0
+      },
+      {
+        "label": "Travel (\u20ac)",
+        "default": 160.0
+      },
+      {
+        "label": "Gear (\u20ac)",
+        "default": 70.0
+      }
+    ],
+    "expr": "a+b+c"
+  }
+]
